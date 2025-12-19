@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Clinical Workflow Agent</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="page">
+    <div class="card">
+        <h1>🩺 Clinical Workflow Automation</h1>
+
+        <p class="subtitle">
+            AI-powered scheduling & care coordination (Safe & Auditable)
+        </p>
+
+        <!-- ✅ SINGLE FORM ONLY -->
+        <form method="post" action="/run">
+            <label>Clinical Request</label>
+
+            <textarea
+                name="request_text"
+                placeholder="Example: Schedule a cardiology follow-up for patient Ravi Kumar next week"
+                required
+            ></textarea>
+
+            <div class="options">
+                <label class="checkbox">
+                    <input type="checkbox" name="dry_run" value="true">
+                    <span>Dry Run (simulate only)</span>
+                </label>
+            </div>
+
+            <button type="submit">Run Workflow</button>
+        </form>
+    </div>
+
+    <!-- ✅ RESULT OUTPUT (ONLY ONCE) -->
+    <!-- RESULT_PLACEHOLDER -->
+
+    <footer>
+        <p>Designed for Clinical Safety & Compliance</p>
+        <p class="author">Created by <strong>Nandha Kumar Murugesan</strong></p>
+    </footer>
+</div>
+
+</body>
+</html>

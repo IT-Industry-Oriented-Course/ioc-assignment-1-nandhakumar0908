@@ -1,0 +1,66 @@
+{"timestamp": "2025-12-19T19:15:07.929016", "event_type": "request_received", "data": {"input": "Schedule a cardiology follow-up for patient Ravi Kumar next week"}}
+{"timestamp": "2025-12-19T19:15:07.932405", "event_type": "function_called", "data": {"function": "search_patient", "output": {"patient_id": "P001", "name": "Ravi Kumar"}}}
+{"timestamp": "2025-12-19T19:15:07.933783", "event_type": "function_called", "data": {"function": "check_insurance", "output": {"patient_id": "P001", "eligible": true}}}
+{"timestamp": "2025-12-19T19:15:07.934776", "event_type": "function_called", "data": {"function": "find_slots", "output": ["2025-01-10 11:00"]}}
+{"timestamp": "2025-12-19T19:15:07.965971", "event_type": "function_called", "data": {"function": "book_appointment", "output": {"status": "confirmed", "patient_id": "P001", "department": "Cardiology", "slot": "2025-01-10 11:00"}}}
+{"timestamp": "2025-12-19T19:15:07.966944", "event_type": "workflow_completed", "data": {"status": "confirmed", "patient_id": "P001", "department": "Cardiology", "slot": "2025-01-10 11:00"}}
+{"timestamp": "2025-12-19T19:15:55.949000", "event_type": "request_received", "data": {"input": "hello"}}
+{"timestamp": "2025-12-19T19:15:55.950448", "event_type": "intent_failed", "data": {"input": "hello"}}
+{"timestamp": "2025-12-19T19:16:14.692208", "event_type": "request_received", "data": {"input": "book appointment"}}
+{"timestamp": "2025-12-19T19:16:14.694796", "event_type": "intent_failed", "data": {"input": "book appointment"}}
+{"timestamp": "2025-12-19T19:17:15.476906", "event_type": "request_received", "data": {"input": "book appointment for Ravi Kumar for cardiology to next week"}}
+{"timestamp": "2025-12-19T19:17:15.479226", "event_type": "intent_failed", "data": {"input": "book appointment for Ravi Kumar for cardiology to next week"}}
+{"timestamp": "2025-12-19T19:26:06.807070", "event_type": "request_received", "data": {"input": "Schedule a cardiology follow-up for patient Ravi Kumar next week"}}
+{"timestamp": "2025-12-19T19:26:06.810342", "event_type": "dry_run", "data": {"action": "schedule_appointment", "patient_name": "Ravi Kumar", "department": "Cardiology", "planned_steps": ["search_patient", "check_insurance", "find_slots", "book_appointment"], "status": "dry_run"}}
+{"timestamp": "2025-12-19T19:27:38.961799", "event_type": "request_received", "data": {"input": "book a cardiology follow-up for patient Ravi Kumar next week"}}
+{"timestamp": "2025-12-19T19:27:38.963847", "event_type": "dry_run", "data": {"action": "schedule_appointment", "patient_name": "Ravi Kumar", "department": "Cardiology", "planned_steps": ["search_patient", "check_insurance", "find_slots", "book_appointment"], "status": "dry_run"}}
+{"timestamp": "2025-12-19T19:27:58.196731", "event_type": "request_received", "data": {"input": "Schedule a cardiology appointment for patient Ravi Kumar next week"}}
+{"timestamp": "2025-12-19T19:27:58.199390", "event_type": "dry_run", "data": {"action": "schedule_appointment", "patient_name": "Ravi Kumar", "department": "Cardiology", "planned_steps": ["search_patient", "check_insurance", "find_slots", "book_appointment"], "status": "dry_run"}}
+{"timestamp": "2025-12-19T19:28:24.946157", "event_type": "request_received", "data": {"input": "book a cardiology follow-up for Ravi Kumar next week"}}
+{"timestamp": "2025-12-19T19:28:24.948071", "event_type": "intent_failed", "data": {"input": "book a cardiology follow-up for Ravi Kumar next week"}}
+{"timestamp": "2025-12-19T19:37:18.649345", "event_type": "request_received", "data": {"input": "book appoiment for Ravi Kumar "}}
+{"timestamp": "2025-12-19T19:37:18.651955", "event_type": "intent_failed", "data": {"input": "book appoiment for Ravi Kumar "}}
+{"timestamp": "2025-12-19T19:37:43.553743", "event_type": "request_received", "data": {"input": "book appointment for Ravi Kumar next week"}}
+{"timestamp": "2025-12-19T19:37:43.555368", "event_type": "intent_failed", "data": {"input": "book appointment for Ravi Kumar next week"}}
+{"timestamp": "2025-12-19T19:38:21.932704", "event_type": "request_received", "data": {"input": "Schedule a  appointment for patient Ravi Kumar next week"}}
+{"timestamp": "2025-12-19T19:38:21.934838", "event_type": "intent_failed", "data": {"input": "Schedule a  appointment for patient Ravi Kumar next week"}}
+{"timestamp": "2025-12-19T19:38:42.901309", "event_type": "request_received", "data": {"input": "book a appointment for patient Ravi kumar"}}
+{"timestamp": "2025-12-19T19:38:42.904447", "event_type": "intent_failed", "data": {"input": "book a appointment for patient Ravi kumar"}}
+{"timestamp": "2025-12-19T19:41:01.216917", "event_type": "request_received", "data": {"input": "Schedule a cardiology appointment for patient Ravi Kumar next week"}}
+{"timestamp": "2025-12-19T19:41:01.219172", "event_type": "dry_run", "data": {"action": "schedule_appointment", "patient_name": "Ravi Kumar", "department": "Cardiology", "planned_steps": ["search_patient", "check_insurance", "find_slots", "book_appointment"], "status": "dry_run"}}
+{"timestamp": "2025-12-19T19:41:15.856246", "event_type": "request_received", "data": {"input": "book a cardiology appointment for patient Ravi Kumar next week"}}
+{"timestamp": "2025-12-19T19:41:15.857836", "event_type": "dry_run", "data": {"action": "schedule_appointment", "patient_name": "Ravi Kumar", "department": "Cardiology", "planned_steps": ["search_patient", "check_insurance", "find_slots", "book_appointment"], "status": "dry_run"}}
+{"timestamp": "2025-12-19T19:42:05.316114", "event_type": "request_received", "data": {"input": "Schedule a appointment for patient Ravi Kumar next week"}}
+{"timestamp": "2025-12-19T19:42:05.318151", "event_type": "intent_failed", "data": {"input": "Schedule a appointment for patient Ravi Kumar next week"}}
+{"timestamp": "2025-12-19T19:54:37.764927", "event_type": "request_received", "data": {"input": " Schedule a  appointment for patient Ravi Kumar next week"}}
+{"timestamp": "2025-12-19T19:54:37.768361", "event_type": "intent_failed", "data": {"input": " Schedule a  appointment for patient Ravi Kumar next week"}}
+{"timestamp": "2025-12-19T19:54:50.884241", "event_type": "request_received", "data": {"input": " Schedule a cardiology appointment for patient Ravi Kumar next week"}}
+{"timestamp": "2025-12-19T19:54:50.886945", "event_type": "dry_run", "data": {"action": "schedule_appointment", "patient_name": "Ravi Kumar", "department": "Cardiology", "planned_steps": ["search_patient", "check_insurance", "find_slots", "book_appointment"], "status": "dry_run"}}
+{"timestamp": "2025-12-19T20:00:45.310341", "event_type": "request_received", "data": {"input": "book a cardiology appointment for Ravi Kumar Patient next week"}}
+{"timestamp": "2025-12-19T20:00:45.313226", "event_type": "intent_failed", "data": {"input": "book a cardiology appointment for Ravi Kumar Patient next week"}}
+{"timestamp": "2025-12-19T20:00:54.606584", "event_type": "request_received", "data": {"input": "book a cardiology appointment for Ravi Kumar Patient next week"}}
+{"timestamp": "2025-12-19T20:00:54.608656", "event_type": "intent_failed", "data": {"input": "book a cardiology appointment for Ravi Kumar Patient next week"}}
+{"timestamp": "2025-12-19T20:00:59.839355", "event_type": "request_received", "data": {"input": "book a cardiology appointment for Ravi Kumar Patient next week"}}
+{"timestamp": "2025-12-19T20:00:59.841894", "event_type": "intent_failed", "data": {"input": "book a cardiology appointment for Ravi Kumar Patient next week"}}
+{"timestamp": "2025-12-19T20:03:53.513273", "event_type": "request_received", "data": {"input": "book a cardiology appointment for Ravi Kumar Patient next week"}}
+{"timestamp": "2025-12-19T20:03:53.516978", "event_type": "intent_failed", "data": {"input": "book a cardiology appointment for Ravi Kumar Patient next week"}}
+{"timestamp": "2025-12-19T20:05:52.799901", "event_type": "request_received", "data": {"input": "Schedule a cardiology appointment for patient Ravi Kumar next week"}}
+{"timestamp": "2025-12-19T20:05:52.803527", "event_type": "dry_run", "data": {"action": "schedule_appointment", "patient_name": "Ravi Kumar", "department": "Cardiology", "planned_steps": ["search_patient", "check_insurance", "find_slots", "book_appointment"], "status": "dry_run"}}
+{"timestamp": "2025-12-19T20:06:38.880924", "event_type": "request_received", "data": {"input": "Schedule a cardiology appointment for patient Ravi Kumar next week"}}
+{"timestamp": "2025-12-19T20:06:38.884446", "event_type": "dry_run", "data": {"action": "schedule_appointment", "patient_name": "Ravi Kumar", "department": "Cardiology", "planned_steps": ["search_patient", "check_insurance", "find_slots", "book_appointment"], "status": "dry_run"}}
+{"timestamp": "2025-12-19T20:06:45.042389", "event_type": "request_received", "data": {"input": "Schedule a cardiology appointment for patient Ravi Kumar next week"}}
+{"timestamp": "2025-12-19T20:06:45.045099", "event_type": "dry_run", "data": {"action": "schedule_appointment", "patient_name": "Ravi Kumar", "department": "Cardiology", "planned_steps": ["search_patient", "check_insurance", "find_slots", "book_appointment"], "status": "dry_run"}}
+{"timestamp": "2025-12-19T20:07:02.226464", "event_type": "request_received", "data": {"input": "Schedule a cardiology appointment for patient Ravi Kumar next week"}}
+{"timestamp": "2025-12-19T20:07:02.247646", "event_type": "dry_run", "data": {"action": "schedule_appointment", "patient_name": "Ravi Kumar", "department": "Cardiology", "planned_steps": ["search_patient", "check_insurance", "find_slots", "book_appointment"], "status": "dry_run"}}
+{"timestamp": "2025-12-19T20:07:19.398140", "event_type": "request_received", "data": {"input": "Schedule a cardiology appointment for patient Ravi Kumar next week"}}
+{"timestamp": "2025-12-19T20:07:19.400489", "event_type": "dry_run", "data": {"action": "schedule_appointment", "patient_name": "Ravi Kumar", "department": "Cardiology", "planned_steps": ["search_patient", "check_insurance", "find_slots", "book_appointment"], "status": "dry_run"}}
+{"timestamp": "2025-12-19T20:11:28.581957", "event_type": "request_received", "data": {"input": "book a cardiology appointment for patient Ravi Kumar next weeK"}}
+{"timestamp": "2025-12-19T20:11:28.584734", "event_type": "function_called", "data": {"function": "search_patient", "output": {"patient_id": "P001", "name": "Ravi Kumar"}}}
+{"timestamp": "2025-12-19T20:11:28.586851", "event_type": "function_called", "data": {"function": "check_insurance", "output": {"patient_id": "P001", "eligible": true}}}
+{"timestamp": "2025-12-19T20:11:28.588714", "event_type": "function_called", "data": {"function": "find_slots", "output": ["2025-01-10 11:00"]}}
+{"timestamp": "2025-12-19T20:11:28.590780", "event_type": "function_called", "data": {"function": "book_appointment", "output": {"status": "confirmed", "patient_id": "P001", "department": "Cardiology", "slot": "2025-01-10 11:00"}}}
+{"timestamp": "2025-12-19T20:11:28.593192", "event_type": "workflow_completed", "data": {"status": "confirmed", "patient_id": "P001", "department": "Cardiology", "slot": "2025-01-10 11:00"}}
+{"timestamp": "2025-12-19T20:11:37.704484", "event_type": "request_received", "data": {"input": "book a cardiology appointment for patient Ravi Kumar next wee"}}
+{"timestamp": "2025-12-19T20:11:37.707667", "event_type": "dry_run", "data": {"action": "schedule_appointment", "patient_name": "Ravi Kumar", "department": "Cardiology", "planned_steps": ["search_patient", "check_insurance", "find_slots", "book_appointment"], "status": "dry_run"}}
+{"timestamp": "2025-12-19T20:11:44.293256", "event_type": "request_received", "data": {"input": "book a cardiology appointment for patient Ravi Kumar next wee"}}
+{"timestamp": "2025-12-19T20:11:44.295263", "event_type": "dry_run", "data": {"action": "schedule_appointment", "patient_name": "Ravi Kumar", "department": "Cardiology", "planned_steps": ["search_patient", "check_insurance", "find_slots", "book_appointment"], "status": "dry_run"}}
